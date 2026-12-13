@@ -8,7 +8,7 @@ Data w postaci `RRRR-MM-DD`. W kolumnie „wynik” wpisz `OK` albo `błąd`.
 
 | Data | Ćwiczenie | Narzędzie | Czego zapytałem (prompt) | Skrót odpowiedzi | Jak sprawdziłem | Wynik |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-13 | 1 | Gemini | Zamień liczbę 13 na zapis dwójkowy, samymi znakami 0 i 1 | 1101 | Policzyłem ręcznie: 13 = 8 + 4 + 1, czyli 1101 | OK |
+| 2026-12-13 | 1 | Gemini | Napisz funkcje w JavaScript: naBity która zwraca tekst z samych znaków 0 i 1, bez przedrostka. Przykład: naBity(13) ma zwrócić "1101". Liczba 0 ma zwrócić "0". | 1101 | Policzyłem ręcznie: 13 = 8 + 4 + 1, czyli 1101 | OK |
 |2026-12-13 | 1 | Gemini | | | | |
 
 ## Czego tu nie wpisuj
